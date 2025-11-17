@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pepsi Naubahar Employee Portal</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;700&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { 
+      font-family:'Segoe UI',sans-serif; 
+      background:#000; 
+      color:#fff; 
+      min-height:100vh; 
+      line-height:1.5;
+    }
+
+    .header {
+      position: relative;
+      height: 220px;
+      background: url('https://i.postimg.cc/prWwjZS4/In-Shot-20250811-104404755.jpg') no-repeat center/cover;
+    }
+
+    .header::before { content: none; }
+    .header-text { visibility: hidden; }
+
+    .main-section { 
+      display:flex; 
+      padding:30px; 
+      gap:30px; 
+      flex-wrap:wrap; 
+      max-width:1400px;
+      margin:auto;
+    }
+    .main-content { flex:2; min-width:300px; }
+    .side-panel { 
+      flex:1; 
+      min-width:280px; 
+      background:#0a0a0a; 
+      padding:20px;
+      border-left:2px solid #0033cc; 
+      border-radius:10px; 
+    }
+
+    .section { 
+      background:#111; 
+      padding:20px; 
+      margin-bottom:20px;
+      border-radius:10px; 
+      box-shadow:0 0 15px rgba(0,51,204,0.3); 
+      transition:transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .section:hover {
+      transform:translateY(-3px);
+      box-shadow:0 0 20px rgba(0,51,204,0.6);
+    }
+    .section h2 { 
+      font-size:18px; 
+      margin-bottom:15px; 
+      border-left:4px solid #007bff;
+      padding-left:10px; 
+    }
+    .section ul { list-style:none; }
+    .section li { 
+      padding:10px; 
+      background:#1a1a1a; 
+      margin-bottom:10px;
+      border-left:4px solid #e50914; 
+      border-radius:5px; 
+      transition:background 0.2s ease;
+    }
+    .section li:hover { background:#222; }
+
+    .moving-updates {
+      background: #111;
+      color: #fff;
+      margin: 10px auto 0;
+      padding: 10px 15px;
+      height: 260px;
+      overflow: hidden;
+      position: relative;
+      font-size: 16px;
+      box-shadow: 0 0 15px rgba(0, 51, 204, 0.4);
+      border: 1px solid rgba(255,255,255,0.1);
+      max-width: 600px;
+      border-radius: 8px;
+    }
+    .moving-updates ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      animation: scroll-up 40s linear infinite;
+    }
+    .moving-updates li {
+      padding: 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .moving-updates li img {
+      width: 40px;
+      height: 40px;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+    .moving-updates li a {
+      color: #fff;
+      text-decoration: none;
+      flex: 1;
+      transition:color 0.2s ease;
+    }
+    .moving-updates li a:hover {
+      text-decoration: underline;
+      color:#1e90ff;
+    }
+    @keyframes scroll-up {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-50%); }
+    }
+
+    @media (max-width:900px) {
+      .main-section { flex-direction:column; }
+      .side-panel { border-left:none; border-top:2px solid #0033cc; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-text">
+      <h1>Welcome to Pepsi Naubahar Employee Portal</h1>
+      <p>Stay connected. Stay informed. Stay inspired.</p>
+    </div>
+  </div>
+
+  <div class="main-section">
+    <div class="main-content">
+      <div class="section">
+        <h2>🏢 Company Updates</h2>
+        <div class="moving-updates">
+          <ul>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">NBC achieved record production of 2.5M cases in July 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">NBC received PepsiCo Global Safety Excellence Award</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">New ISO 45001 Certification achieved in Q2 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">Preventive maintenance schedule updated for Q3 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">Energy Saving Project reduced electricity use by 12%</a>
+            </li>
+            <!-- duplicate for smooth loop -->
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">NBC achieved record production of 2.5M cases in July 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">NBC received PepsiCo Global Safety Excellence Award</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">New ISO 45001 Certification achieved in Q2 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">Preventive maintenance schedule updated for Q3 2025</a>
+            </li>
+            <li>
+              <img src="https://i.postimg.cc/rs5ckJHP/IMG-20250810-WA0174.jpg">
+              <a href="#">Energy Saving Project reduced electricity use by 12%</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>👏 Team Contributions</h2>
+        <ul>
+          <li>Assisted in reducing downtime by 18% in Q2 2025</li>
+          <li>Trained 10+ interns on safety & quality SOPs</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>🏆 Key Achievements</h2>
+        <ul>
+          <li>Best Production Team of the Year – 2024</li>
+          <li>Energy Saving Project: Reduced electricity usage by 12%</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>📚 Trainings & Workshops</h2>
+        <ul>
+          <li>Workforce Planning Workshop – July 2025</li>
+          <li>GMP Compliance – PepsiCo Certified</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>❤ Health & Safety Highlights</h2>
+        <ul>
+          <li>Zero accidents reported in last 90 days</li>
+          <li>New safety equipment installed in all zones</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>📌 Activity</h2>
+        <ul>
+          <li>Participated in Fire Safety Drill – Aug 2025</li>
+          <li>Updated Preventive Maintenance Calendar</li>
+          <li>Presented monthly report to Operations Head</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>💼 Employee Recognition</h2>
+        <ul>
+          <li>Employee of the Month – July 2025: Ahmed Khan</li>
+          <li>Top Innovator Award – Process Improvement: Sara Malik</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>🌱 CSR & Community Engagement</h2>
+        <ul>
+          <li>Volunteered 200+ hours for local school renovation</li>
+          <li>Planted 500 trees in the Green Pakistan Drive</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>📈 Performance Highlights</h2>
+        <ul>
+          <li>Achieved 95% production target efficiency in Q2</li>
+          <li>Customer satisfaction rating increased to 4.8/5</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="side-panel">
+      <div class="section">
+        <h2>🔔 Notifications</h2>
+        <ul>
+          <li>Shift changed for Monday. Check HR sheet.</li>
+          <li>Submit timesheet before 5 PM today.</li>
+          <li>New safety protocols implemented.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>📢 Announcements</h2>
+        <ul>
+          <li>HR leaves policy updated — August 2025.</li>
+          <li>New vending machines installed in Block B.</li>
+          <li>Submit training feedback by 10th Aug.</li>
+        </ul>
+      </div>
+
+      <!-- New Company Policy Section -->
+      <div class="section">
+        <h2>📜 Company Policy</h2>
+        <ul>
+          <li>All employees must wear ID badges at all times on premises.</li>
+          <li>Mobile phone use is restricted to break areas only.</li>
+          <li>Overtime requires prior approval from department head.</li>
+          <li>Confidential company data must not be shared externally.</li>
+          <li>Report unsafe conditions immediately to the Safety Officer.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>📅 Upcoming Events</h2>
+        <ul>
+          <li>Annual Dinner - 25th August</li>
+          <li>Fire Drill - 16th August (Mandatory)</li>
+          <li>PepsiCo Global Audit - September</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
